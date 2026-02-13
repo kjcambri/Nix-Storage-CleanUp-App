@@ -1,0 +1,44 @@
+name: nix_ai
+description: Nix - The Zero-Waste Digital Agent
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  firebase_storage: ^12.3.2
+  cloud_functions: ^5.1.2
+
+  # State Management
+  provider: ^6.1.2
+
+  # UI & Utilities
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.1.2
+  image: ^4.3.0
+
+  # HTTP & JSON
+  http: ^1.2.2
+  json_annotation: ^4.9.0
+
+  # Google AI (Gemini) - Using Vertex AI via HTTP instead
+  # google_generative_ai: ^0.5.2  # Commented out - will use Vertex AI via HTTP
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.13
+  json_serializable: ^6.8.0
+
+flutter:
+  uses-material-design: true
+
